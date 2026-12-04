@@ -14,5 +14,12 @@
     "cds": "cds-serve",
     "start": "cds run"
   },
-  "private": true
+  "private": true,
+  "cds": {
+    "requires": {
+      "auth": {
+        "kind": "mocked"
+      }
+    }  
+  }
 }
