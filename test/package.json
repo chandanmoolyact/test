@@ -16,7 +16,17 @@
   },
   "private": true,
   "cds": {
+    "server":{
+      "index":true
+    },
     "requires": {
+      "db": {
+        "kind": "sqlite",
+        "impl": "@cap-js/sqlite",
+        "credentials": {
+          "url": ":memory:"
+        }
+      },
       "auth": {
         "kind": "mocked"
       }
